@@ -1,0 +1,176 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <meta name="description"
+        content="Contact Thompson Great – OffiXial Design Studio. Start a project, ask a question, or just say hello." />
+    <title>Contact – OffiXial Design Studio</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link
+        href="https://fonts.googleapis.com/css2?family=Outfit:wght@300;400;500;600;700;800;900&family=DM+Serif+Display:ital@0;1&display=swap"
+        rel="stylesheet" />
+    <link rel="stylesheet" href="style.css" />
+</head>
+
+<body>
+
+    <!-- NAV -->
+    <nav class="nav scrolled" id="nav">
+        <a href="index.html" class="nav__logo">
+            <span class="logo-mark">OD</span>
+            <span class="logo-name">OffiXial Design Studio</span>
+        </a>
+        <ul class="nav__links" id="navLinks">
+            <li><a href="index.html" class="nav__link">Home</a></li>
+            <li><a href="about.html" class="nav__link">About</a></li>
+            <li><a href="services.html" class="nav__link">Services</a></li>
+            <li><a href="projects.html" class="nav__link">Projects</a></li>
+            <li><a href="contact.html" class="nav__link active">Contact</a></li>
+        </ul>
+        <a href="contact.html" class="btn btn--outline nav__cta">Let's Talk</a>
+        <button class="nav__hamburger" id="hamburger" aria-label="Toggle menu">
+            <span></span><span></span><span></span>
+        </button>
+    </nav>
+
+    <!-- PAGE HERO -->
+    <div class="page-hero">
+        <div class="blob blob--1"></div>
+        <div class="blob blob--2"></div>
+        <div class="grid-overlay"></div>
+        <div class="container">
+            <p class="section__eyebrow reveal">Get In Touch</p>
+            <h1 class="page-hero__title reveal">Let's Build Something <span class="gradient-text">Great</span></h1>
+            <p class="page-hero__sub reveal">Have a project in mind? I'd love to hear about it.</p>
+        </div>
+    </div>
+
+    <!-- CONTACT -->
+    <section class="section">
+        <div class="container contact__wrap">
+            <div class="contact__left reveal">
+                <h2 class="section__title">Say <span class="gradient-text">Hello</span></h2>
+                <p class="section__body">Whether you have a project ready to go or just want to explore possibilities —
+                    my inbox is always open.</p>
+                <div class="contact__links">
+                    <a href="mailto:offfficialdanny181@gmail.com" class="contact__link">
+                        <div class="cl-icon">✉</div>
+                        <span>offfficialdanny181@gmail.com</span>
+                    </a>
+                    <a href="https://x.com/1stOffixial" target="_blank" rel="noopener" class="contact__link">
+                        <div class="cl-icon">𝕏</div>
+                        <span>@1stOffixial</span>
+                    </a>
+                    <a href="https://www.linkedin.com/in/great-thompson-1324183b2?utm_source=share&utm_campaign=share_via&utm_content=profile&utm_medium=android_app"
+                        target="_blank" rel="noopener" class="contact__link">
+                        <div class="cl-icon">in</div>
+                        <span>Thompson Great</span>
+                    </a>
+                </div>
+            </div>
+            <form class="contact__form reveal" id="contactForm">
+                <div class="form-group">
+                    <label for="name">Your Name</label>
+                    <input type="text" id="name" name="name" placeholder="e.g. Alex Johnson" required />
+                </div>
+                <div class="form-group">
+                    <label for="email">Email Address</label>
+                    <input type="email" id="email" name="email" placeholder="alex@example.com" required />
+                </div>
+                <div class="form-group">
+                    <label for="project">Project Type</label>
+                    <select id="project" name="project">
+                        <option value="">Select a service…</option>
+                        <option>Brand Identity</option>
+                        <option>Web Design</option>
+                        <option>Creative Direction</option>
+                        <option>Print &amp; Digital</option>
+                        <option>Other</option>
+                    </select>
+                </div>
+                <div class="form-group">
+                    <label for="message">Tell Me About Your Project</label>
+                    <textarea id="message" name="message" rows="5"
+                        placeholder="Describe your project, goals, and timeline…" required></textarea>
+                </div>
+                <button type="submit" class="btn btn--primary btn--full" id="submitBtn">
+                    Send Message <span class="btn-arrow">→</span>
+                </button>
+                <p class="form-note" id="formFeedback"></p>
+            </form>
+        </div>
+    </section>
+
+    <!-- TESTIMONIALS -->
+    <section class="section section--alt">
+        <div class="container">
+            <div class="section__header">
+                <p class="section__eyebrow reveal">Kind Words</p>
+                <h2 class="section__title reveal">What Clients <span class="gradient-text">Say</span></h2>
+            </div>
+            <div class="testimonials__grid">
+                <div class="testi-card reveal">
+                    <div class="testi-card__stars">★★★★★</div>
+                    <p class="testi-card__quote">"Thompson completely transformed our brand. He understood our vision
+                        instantly and delivered beyond what we imagined. OffiXial Design Studio is the real deal."</p>
+                    <div class="testi-card__author">
+                        <div class="testi-avatar">A</div>
+                        <div>
+                            <strong>Amara Osei</strong>
+                            <span>Founder, Nova Collective</span>
+                        </div>
+                    </div>
+                </div>
+                <div class="testi-card reveal">
+                    <div class="testi-card__stars">★★★★★</div>
+                    <p class="testi-card__quote">"Working with Thompson was the best design decision we made. Our new
+                        website converted 3× better in the first month. Absolutely elite work."</p>
+                    <div class="testi-card__author">
+                        <div class="testi-avatar">J</div>
+                        <div>
+                            <strong>James Kofi</strong>
+                            <span>CEO, Pulse Health</span>
+                        </div>
+                    </div>
+                </div>
+                <div class="testi-card reveal">
+                    <div class="testi-card__stars">★★★★★</div>
+                    <p class="testi-card__quote">"Pure creative genius. The Forge campaign visuals drove massive
+                        engagement and put our brand on the map. Couldn't recommend OffiXial Design Studio more highly."
+                    </p>
+                    <div class="testi-card__author">
+                        <div class="testi-avatar">R</div>
+                        <div>
+                            <strong>Rita Mensah</strong>
+                            <span>Marketing Lead, Forge Footwear</span>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- FOOTER -->
+    <footer class="footer">
+        <div class="container footer__inner">
+            <a href="index.html" class="nav__logo">
+                <span class="logo-mark">OD</span>
+                <span class="logo-name">OffiXial Design Studio</span>
+            </a>
+            <p class="footer__copy">© 2026 OffiXial Design Studio. Thompson Great. All rights reserved.</p>
+            <div class="footer__socials">
+                <a href="mailto:offfficialdanny181@gmail.com" aria-label="Email">✉</a>
+                <a href="https://x.com/1stOffixial" target="_blank" rel="noopener" aria-label="X (Twitter)">𝕏</a>
+                <a href="https://www.linkedin.com/in/great-thompson-1324183b2?utm_source=share&utm_campaign=share_via&utm_content=profile&utm_medium=android_app"
+                    target="_blank" rel="noopener" aria-label="LinkedIn">in</a>
+            </div>
+        </div>
+    </footer>
+
+    <script src="main.js"></script>
+</body>
+
+</html>
